@@ -1,0 +1,16 @@
+[ {
+  "title" : "Lalka",
+  "author" : "Bolesław Prus",
+  "year" : 1890,
+  "borrowed" : true
+}, {
+  "title" : "Potop",
+  "author" : "Henryk Sienkiewicz",
+  "year" : 1896,
+  "borrowed" : false
+}, {
+  "title" : "Zbrodnia i kara",
+  "author" : "Fiodor Dostojewski",
+  "year" : 1866,
+  "borrowed" : false
+} ]

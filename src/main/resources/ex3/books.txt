@@ -1,0 +1,3 @@
+Lalka, Bolesław Prus, 1890, true
+Potop, Henryk Sienkiewicz, 1896, false
+Zbrodnia i kara, Fiodor Dostojewski, 1866, false
